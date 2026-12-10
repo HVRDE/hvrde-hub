@@ -1,98 +1,88 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="HVRDE — игровые стримы, реакции, челленджи и честное общение с комьюнити.">
-  <title>HVRDE HUB — официальный сайт</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="HVRDE HUB — официальный хаб стримера HVRDE. TikTok LIVE, расписание, игровые плейлисты, записи эфиров и поддержка.">
+<title>HVRDE HUB — официальный хаб</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="noise"></div>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="HVRDE, на главную">HVRDE<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i><i></i></button>
-    <nav class="nav" id="nav">
-      <a class="active" href="#home">Главная</a><a href="#streams">Эфиры</a><a href="#content">Контент</a><a href="#support">Поддержка</a><a href="#donations">Донаты</a><a href="#about">Обо мне</a>
-    </nav>
-    <div class="head-actions">
-      <a class="icon-link tiktok" href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noreferrer" aria-label="TikTok">♪</a>
-      <a class="icon-link" href="https://www.youtube.com/@HVRDE" target="_blank" rel="noreferrer" aria-label="YouTube">▶</a>
-      <a class="icon-link" href="https://www.twitch.tv/hvrde" target="_blank" rel="noreferrer" aria-label="Twitch">▣</a>
-      <a class="outline-btn small" href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noreferrer">Подписаться</a>
+<div class="ambient"></div><div class="noise"></div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">H</span><span>HVRDE <b>HUB</b></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav class="nav" id="nav">
+    <a class="active" href="#home">Главная</a><a href="#schedule">Расписание</a><a href="#playlists">Плейлисты</a><a href="#content">Контент</a><a href="#support">Поддержка</a>
+  </nav>
+</header>
+<main>
+<section class="hero wrap" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow"><i></i> ОФИЦИАЛЬНЫЙ HUB · KAZAKHSTAN</p>
+    <h1>HVRDE</h1>
+    <p class="hero-sub">СТРИМЫ <b>·</b> ВИДЕО <b>·</b> КОНТЕНТ <b>·</b> СООБЩЕСТВО</p>
+    <p class="hero-text">Добро пожаловать в мой хаб. Здесь расписание эфиров, игровые плейлисты, записи стримов и способы поддержать канал.</p>
+    <div class="hero-actions"><a class="btn primary" href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noopener"><span class="tiktok-glyph">♪</span> СМОТРЕТЬ LIVE В TIKTOK <i>↗</i></a><a class="btn ghost" href="#schedule">РАСПИСАНИЕ ЭФИРОВ</a></div>
+    <div class="socials">
+      <a class="social" href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noopener"><b>♪</b><span><strong>TikTok</strong><small>ПОДПИСАТЬСЯ</small></span><i>↗</i></a>
+      <a class="social" href="https://www.youtube.com/@HVRDE?sub_confirmation=1" target="_blank" rel="noopener"><b>▶</b><span><strong>YouTube</strong><small>ПОДПИСАТЬСЯ</small></span><i>↗</i></a>
+      <a class="social" href="https://www.twitch.tv/hvrde" target="_blank" rel="noopener"><b>▣</b><span><strong>Twitch</strong><small>ПОДПИСАТЬСЯ</small></span><i>↗</i></a>
     </div>
-  </header>
+  </div>
+  <div class="hero-art"><div class="ring"></div><img src="assets/hvrde-portrait.png" alt="Фирменный образ HVRDE"><span class="art-stamp">NO SCRIPT<br>JUST GAME</span></div>
+  <aside class="support-card" id="support">
+    <div class="support-head"><span class="heart-icon">♡</span><div><small>ТВОЯ ПОДДЕРЖКА ИМЕЕТ ЗНАЧЕНИЕ</small><h2>ПОДДЕРЖАТЬ HVRDE</h2></div></div>
+    <p>Нравится контент? Поддержи развитие канала. Любая поддержка помогает делать больше!</p>
+    <a class="btn donate" href="https://www.donationalerts.com/r/hvrdedo" target="_blank" rel="noopener">♡ <span>ПОДДЕРЖАТЬ АВТОРА<br><small>DONATIONALERTS</small></span><i>↗</i></a>
+    <small class="thanks">Спасибо, что помогаешь развивать HVRDE ❤️</small>
+  </aside>
+</section>
 
-  <main>
-    <section class="hero wrap" id="home">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="red-dot"></span> СТРИМЕР · КОНТЕНТ-МЕЙКЕР · ГЕЙМЕР</p>
-        <h1>HVRDE</h1>
-        <p class="hero-lead">Основная площадка — TikTok LIVE.<br class="desktop"> Игры, живое общение и контент без постановки.</p>
-        <div class="hero-buttons">
-          <a class="btn primary" href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noreferrer"><span>●</span> Смотреть LIVE в TikTok</a>
-          <a class="btn secondary" href="#support"><span>♡</span> Поддержать</a>
-        </div>
-        <div class="social-strip">
-          <a class="social-card" href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noreferrer"><b class="social-symbol">♪</b><span><strong>TikTok</strong><small>ПОДПИСАТЬСЯ · @thehvrde</small></span><b class="arrow">↗</b></a>
-          <a class="social-card" href="https://www.youtube.com/@HVRDE?sub_confirmation=1" target="_blank" rel="noreferrer"><b class="social-symbol yt">▶</b><span><strong>YouTube</strong><small>ПОДПИСАТЬСЯ · HVRDE</small></span><b class="arrow">↗</b></a>
-          <a class="social-card" href="https://www.twitch.tv/hvrde" target="_blank" rel="noreferrer"><b class="social-symbol">▣</b><span><strong>Twitch</strong><small>ПОДПИСАТЬСЯ · HVRDE</small></span><b class="arrow">↗</b></a>
-        </div>
-      </div>
-      <div class="hero-portrait"><img src="assets/hvrde-portrait.png" alt="Фирменный образ HVRDE"><div class="portrait-tag">NO SCRIPT. JUST GAME.</div></div>
-      <div class="hero-bottom"><span>01 / HVRDE UNIVERSE</span><a href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noreferrer">TIKTOK LIVE · ПРОВЕРИТЬ ЭФИР <b>●</b></a></div>
-    </section>
+<section class="playlist-section wrap" id="playlists">
+  <div class="section-heading"><div><small>ВЫБИРАЙ, ЧТО СМОТРЕТЬ</small><h2>ИГРОВЫЕ <em>ПЛЕЙЛИСТЫ</em></h2></div><a href="https://www.youtube.com/@HVRDE/playlists" target="_blank" rel="noopener">ВСЕ ПЛЕЙЛИСТЫ ↗</a></div>
+  <div class="playlist-grid">
+    <a class="playlist cs" href="https://www.youtube.com/@HVRDE/playlists" target="_blank" rel="noopener"><span>FPS · COMPETITIVE</span><strong>CS2</strong><b>ВЫБРАТЬ ПЛЕЙЛИСТ</b><i>▶</i></a>
+    <a class="playlist warface" href="https://www.youtube.com/@HVRDE/playlists" target="_blank" rel="noopener"><span>FPS · ACTION</span><strong>WARFACE</strong><b>ВЫБРАТЬ ПЛЕЙЛИСТ</b><i>▶</i></a>
+    <a class="playlist gta" href="https://www.youtube.com/@HVRDE/playlists" target="_blank" rel="noopener"><span>OPEN WORLD</span><strong>GTA V</strong><b>ВЫБРАТЬ ПЛЕЙЛИСТ</b><i>▶</i></a>
+    <a class="playlist story" href="https://www.youtube.com/@HVRDE/playlists" target="_blank" rel="noopener"><span>WALKTHROUGHS</span><strong>STORY GAMES</strong><b>ПРОХОЖДЕНИЯ</b><i>▶</i></a>
+  </div>
+</section>
 
-    <section class="feature-grid wrap" id="streams">
-      <article class="panel schedule-panel">
-        <div class="panel-heading"><div class="heading-icon">▦</div><div><p class="section-kicker">НЕ ПРОПУСТИ</p><h2>РАСПИСАНИЕ СТРИМОВ</h2></div><span class="live-pill"><i></i> WEEKLY</span></div>
-        <p class="muted">Основная площадка — TikTok LIVE · время Казахстана (UTC+5)</p>
-        <div class="schedule-list">
-          <div class="schedule-row"><span class="day">ВТ</span><div class="schedule-info"><b>CS2</b><small>20:30 – 23:00</small></div><span class="game-mark">FPS</span></div>
-          <div class="schedule-row"><span class="day">ЧТ</span><div class="schedule-info"><b>Warface</b><small>20:30 – 23:00</small></div><span class="game-mark">FPS</span></div>
-          <div class="schedule-row"><span class="day">СБ</span><div class="schedule-info"><b>Story Game</b><small>20:30 – 23:00</small></div><span class="game-mark">STORY</span></div>
-        </div>
-        <a class="text-link" href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noreferrer">Открыть TikTok и проверить LIVE <span>↗</span></a><p class="micro-note">Автоматический статус LIVE без официального доступа TikTok API гарантировать нельзя.</p>
-      </article>
+<section class="lower-grid wrap">
+  <article class="panel schedule" id="schedule">
+    <div class="panel-title"><span class="panel-icon">▦</span><div><small>НЕ ПРОПУСТИ</small><h2>РАСПИСАНИЕ СТРИМОВ</h2></div><span class="weekly">WEEKLY</span></div>
+    <p class="muted">Основная площадка — TikTok LIVE · время Казахстана (UTC+5)</p>
+    <div class="schedule-list">
+      <div class="schedule-row"><span class="day">ВТ</span><b>CS2</b><span>20:30–23:00</span></div>
+      <div class="schedule-row"><span class="day">ЧТ</span><b>Warface</b><span>20:30–23:00</span></div>
+      <div class="schedule-row"><span class="day">СБ</span><b>Story Game</b><span>20:30–23:00</span></div>
+    </div>
+    <a class="inline-link" href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noopener">ПРОВЕРИТЬ, ИДУТ ЛИ СЕЙЧАС ЭФИРЫ ↗</a>
+    <small class="note">Автоматический LIVE-статус TikTok требует официального API. Пока кнопка открывает профиль.</small>
+  </article>
+  <article class="panel vod" id="content">
+    <div class="panel-title"><span class="panel-icon">▶</span><div><small>СМОТРИ В УДОБНОЕ ВРЕМЯ</small><h2>ЗАПИСИ СТРИМОВ</h2></div></div>
+    <p>Полные записи прямых эфиров, игровые моменты и живые реакции из трансляций.</p>
+    <a class="btn primary full" href="https://youtube.com/playlist?list=PLVBBlpH5olEeeKIhO9C4eny_ChaSb_Cck&si=jF76wMN59wHzo6DZ" target="_blank" rel="noopener">ОТКРЫТЬ ПЛЕЙЛИСТ ЗАПИСЕЙ ↗</a>
+    <a class="inline-link" href="https://www.youtube.com/@HVRDE/shorts" target="_blank" rel="noopener">КРУТЫЕ МОМЕНТЫ · SHORTS ↗</a>
+  </article>
+  <article class="panel stats">
+    <div class="panel-title"><span class="panel-icon">▥</span><div><small>DONATIONALERTS</small><h2>СТАТИСТИКА СТРИМОВ</h2></div></div>
+    <div class="widget-wrap"><iframe title="Статистика стримов HVRDE" src="https://www.donationalerts.com/widget/stream-stats/2548152?token=HyI1DRdgcEBm6OA1i8GP" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <a class="inline-link" href="https://www.donationalerts.com/r/hvrdedo" target="_blank" rel="noopener">ОТПРАВИТЬ ДОНАТ ↗</a>
+    <small class="note">Если DonationAlerts блокирует встраивание, статистика может не отображаться. Кнопка доната работает отдельно.</small>
+  </article>
+</section>
 
-      <article class="panel support-panel" id="support">
-        <div class="panel-heading"><div class="heading-icon heart">♡</div><div><p class="section-kicker">ТВОЯ ПОДДЕРЖКА ИМЕЕТ ЗНАЧЕНИЕ</p><h2>ПОДДЕРЖАТЬ HVRDE</h2></div></div>
-        <p class="support-copy">Нравится контент? Поддержи развитие канала. Любая поддержка помогает делать больше.</p>
-        <div class="support-actions"><a class="btn primary full" id="donateButton" href="https://www.donationalerts.com/r/hvrdedo" target="_blank" rel="noreferrer">♡ &nbsp; Поддержать автора · DonationAlerts</a><p class="micro-note" id="donateNote">Спасибо, что помогаешь развивать HVRDE ❤️</p></div>
-      </article>
-
-
-    </section>
-
-    <section class="content-section wrap" id="content">
-      <div class="section-title"><div><p class="section-kicker">СМОТРИ, ЧТО ПРОИСХОДИТ</p><h2>КОНТЕНТ <em>БЕЗ ФИЛЬТРОВ</em></h2></div><a class="text-link" href="https://www.youtube.com/@HVRDE/videos" target="_blank" rel="noreferrer">Все видео <span>↗</span></a></div>
-      <div class="content-grid">
-        <a class="video-card" href="https://www.youtube.com/@HVRDE/shorts" target="_blank" rel="noreferrer"><div class="video-art art-one"><span>CS2</span><b>КРУТЫЕ МОМЕНТЫ</b><i>▶</i></div><div class="video-meta"><span>SHORTS / GAMING</span><b>Лучшие игровые моменты</b></div></a>
-        <a class="video-card" href="https://youtube.com/playlist?list=PLVBBlpH5olEeeKIhO9C4eny_ChaSb_Cck" target="_blank" rel="noreferrer"><div class="video-art art-two"><span>HVRDE LIVE</span><b>ЗАПИСИ СТРИМОВ</b><i>▶</i></div><div class="video-meta"><span>STREAM VOD</span><b>Полные записи прямых эфиров</b></div></a>
-        <a class="video-card" href="https://www.youtube.com/@HVRDE/playlists" target="_blank" rel="noreferrer"><div class="video-art art-three"><span>WARFACE</span><b>ВЫБРАТЬ ПЛЕЙЛИСТ</b><i>▶</i></div><div class="video-meta"><span>PLAYLISTS</span><b>Warface, челленджи и другие подборки</b></div></a>
-      </div>
-    </section>
-
-    <section class="donations-section wrap" id="donations">
-      <div class="section-title"><div><p class="section-kicker">СПАСИБО ЗА ПОДДЕРЖКУ</p><h2>ПОСЛЕДНИЕ <em>ДОНАТЫ</em></h2></div><a class="text-link" href="https://www.donationalerts.com/r/hvrdedo" target="_blank" rel="noreferrer">Отправить донат <span>↗</span></a></div>
-      <div class="donations-frame"><iframe title="Последние донаты HVRDE" src="https://www.donationalerts.com/widget/lastdonations?alert_type=1&amp;limit=25&amp;token=HyI1DRdgcEBm6OA1i8GP" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-      <p class="micro-note">Если виджет не отображается, проверьте настройки публичного виджета в DonationAlerts.</p>
-    </section>
-
-    <section class="about-section wrap" id="about">
-      <div class="about-mark"><img src="assets/hvrde-portrait.png" alt="Аватар HVRDE"><span>H</span></div>
-      <div class="about-copy"><p class="section-kicker">КТО ЗА НИКОМ</p><h2>НЕ ПРОСТО ИГРАЮ.<br><em>СОЗДАЮ ДВИЖЕНИЕ.</em></h2><p>Я HVRDE. Здесь игровые стримы, CS2, Warface, сюжетные прохождения, реакции и эксперименты с контентом. Без постановки и фальшивых эмоций. Залетай в эфир и становись частью комьюнити.</p></div>
-      <div class="about-stats"><div><b>03</b><small>ЭФИРА В НЕДЕЛЮ</small></div><div><b>LIVE</b><small>ОБЩЕНИЕ С ЧАТОМ</small></div><div><b>KZ</b><small>КАЗАХСТАН</small></div></div>
-    </section>
-  </main>
-
-  <footer class="footer wrap"><a class="brand" href="#home">HVRDE<span>.</span></a><p>ИГРАЕМ. СОЗДАЁМ. ДВИГАЕМСЯ ДАЛЬШЕ.</p><div class="footer-links"><a href="https://www.youtube.com/@HVRDE" target="_blank" rel="noreferrer">YouTube</a><a href="https://www.tiktok.com/@thehvrde" target="_blank" rel="noreferrer">TikTok</a><a href="https://www.twitch.tv/hvrde" target="_blank" rel="noreferrer">Twitch</a></div><small>© <span id="year"></span> HVRDE. Все права защищены.</small></footer>
-  <script src="config.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<section class="about wrap">
+  <div class="about-avatar"><img src="assets/hvrde-portrait.png" alt="HVRDE"></div>
+  <div><small>КТО ЗА НИКОМ</small><h2>НЕ ПРОСТО ИГРАЮ.<br><em>СОЗДАЮ ДВИЖЕНИЕ.</em></h2><p>Я HVRDE. Игровые стримы, CS2, Warface, сюжетные прохождения, технологии и эксперименты с контентом. Залетай в эфир, участвуй в чате и становись частью комьюнити.</p></div>
+  <div class="about-tag"><b>03</b><small>ЭФИРА В НЕДЕЛЮ</small><b>LIVE</b><small>ОБЩЕНИЕ С ЧАТОМ</small></div>
+</section>
+</main>
+<footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">H</span><span>HVRDE <b>HUB</b></span></a><span>ИГРАЕМ. СОЗДАЁМ. ДВИГАЕМСЯ ДАЛЬШЕ.</span><small>© <span id="year"></span> HVRDE</small></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

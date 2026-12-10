@@ -1,14 +1,30 @@
-HVRDE HUB v2 — публичный промо-сайт. Planner в проект НЕ входит.
+HVRDE HUB — public static website
+================================
 
-Обновления v2:
-- TikTok указан основной площадкой; кнопка ведёт в профиль @thehvrde.
-- Добавлены ссылки подписки на TikTok, YouTube и Twitch.
-- DonationAlerts: кнопка поддержки ведёт на https://www.donationalerts.com/r/hvrdedo
-- Контент: крутые моменты, записи стримов (указанный YouTube playlist), каталог плейлистов.
-- Добавлен виджет последних донатов DonationAlerts.
-- Использованы присланные HVRDE portrait и красный дым в высоком качестве.
+Deploy:
+- GitHub repository: HVRDE/hvrde-hub
+- Cloudflare Pages
+- Production branch: main
+- Framework preset: None
+- Build command: leave empty
+- Build output directory: /
 
-Публикация через GitHub: загрузить ВСЁ содержимое этой папки в корень репозитория, включая assets/.
-Cloudflare Pages: подключить GitHub repo HVRDE/hvrde-hub; production branch main; build command пустой; build output directory / (корень).
+Files:
+- index.html
+- styles.css
+- app.js
+- config.js
+- assets/
 
-О статусе TikTok LIVE: сайт открывает профиль TikTok для проверки эфира. Надёжно определять LIVE автоматически без официального доступа TikTok API нельзя.
+Current features:
+- Responsive black/red HVRDE branded public hub
+- TikTok-first hero and social follow links
+- Schedule (Tue CS2, Thu Warface, Sat Story Game; 20:30–23:00 Kazakhstan time)
+- Playlist links, stream recordings and Shorts
+- DonationAlerts donation link and stream-stats widget embed
+- About section and mobile navigation
+
+Important:
+- The DonationAlerts widget may refuse iframe embedding due to provider-side security headers. The direct donation link remains available.
+- TikTok LIVE status cannot be truthfully auto-detected without an authorized TikTok API integration.
+- Planner-to-HUB publishing sync is NOT enabled in this static build yet. The next integration step is to add a separate public HUB settings table in Supabase, publish fields from the private Planner, and have this site read only those public fields. Do not expose the Planner table or service-role keys.
