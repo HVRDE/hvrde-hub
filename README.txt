@@ -28,3 +28,8 @@ Important:
 - DonationAlerts statistics iframe has been removed because the provider blocks embedding. The direct donation link remains available.
 - TikTok LIVE status cannot be truthfully auto-detected without an authorized TikTok API integration.
 - Planner-to-HUB publishing sync is NOT enabled in this static build yet. The next integration step is to add a separate public HUB settings table in Supabase, publish fields from the private Planner, and have this site read only those public fields. Do not expose the Planner table or service-role keys.
+
+LIVE SUPABASE SYNC:
+- HUB reads public row hvrde_hub (id=main) from the existing Supabase project.
+- Schedule is rendered from the published JSON data and refreshed every 15 seconds.
+- If Supabase is unavailable, the built-in static schedule remains as a fallback.

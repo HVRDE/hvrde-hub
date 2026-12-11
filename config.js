@@ -1,5 +1,7 @@
 /* HVRDE HUB public configuration */
 window.HVRDE_CONFIG = {
+  supabaseUrl: "https://fwkqrbrunwzcvlssmhbt.supabase.co",
+  supabasePublishableKey: "sb_publishable_-GVCBVhJkvgDlG7YS23l4g_0Si-PFXv",
   donateUrl: "https://www.donationalerts.com/r/hvrdedo",
   tiktokUrl: "https://www.tiktok.com/@thehvrde",
   youtubeUrl: "https://www.youtube.com/@HVRDE",
