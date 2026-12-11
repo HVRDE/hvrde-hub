@@ -6,6 +6,7 @@ window.HVRDE_CONFIG = {
   tiktokUrl: "https://www.tiktok.com/@thehvrde",
   youtubeUrl: "https://www.youtube.com/@HVRDE",
   twitchUrl: "https://www.twitch.tv/hvrde",
+  telegramUrl: "https://t.me/hvrdeon",
   discordUrl: "",
   streamRecordingsUrl: "https://youtube.com/playlist?list=PLVBBlpH5olEeeKIhO9C4eny_ChaSb_Cck&si=jF76wMN59wHzo6DZ",
   playlistsUrl: "https://www.youtube.com/@HVRDE/playlists",

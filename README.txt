@@ -33,3 +33,5 @@ LIVE SUPABASE SYNC:
 - HUB reads public row hvrde_hub (id=main) from the existing Supabase project.
 - Schedule is rendered from the published JSON data and refreshed every 15 seconds.
 - If Supabase is unavailable, the built-in static schedule remains as a fallback.
+
+Telegram community card: https://t.me/hvrdeon. Its destination is loaded from the public Supabase setting telegramUrl and can be changed in Planner > Publication HUB.

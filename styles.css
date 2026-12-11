@@ -28,3 +28,21 @@ h1{font:700 clamp(76px,9vw,130px)/.9 Oswald,sans-serif;font-style:italic;letter-
 .lower-grid.schedule-only{grid-template-columns:minmax(0,1fr)}
 .lower-grid.schedule-only .schedule{width:100%}
 @media(max-width:700px){.playlist-grid.content-grid{grid-template-columns:1fr}.playlist-grid.content-grid .playlist{min-height:118px}}
+
+
+/* HVRDE community layout: compact schedule + Telegram card */
+.lower-grid.schedule-community-grid{grid-template-columns:minmax(0,1.35fr) minmax(300px,.85fr);align-items:stretch;gap:14px;padding:8px 0 35px}
+.schedule-community-grid .panel{height:100%}
+.telegram-card{position:relative;display:flex;flex-direction:column;isolation:isolate;background:radial-gradient(ellipse at 90% 24%,#087fb733,transparent 42%),linear-gradient(145deg,#151719,#0d0f12);border-color:#23495c}
+.telegram-card:before{content:"";position:absolute;z-index:-1;right:-40px;top:65px;width:210px;height:210px;border:1px solid #229ed944;border-radius:50%;box-shadow:0 0 0 22px #229ed90a,0 0 0 44px #229ed907}
+.telegram-icon{color:#35b8f2;border-color:#187da8}
+.telegram-badge{margin-left:auto;color:#55c9f5;border:1px solid #226783;padding:5px 8px;border-radius:20px;font-size:8px;font-weight:900}
+.telegram-art{display:flex;justify-content:center;align-items:center;min-height:92px;margin:10px 0 2px}
+.telegram-art span{width:72px;height:72px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(145deg,#39bdf4,#1687c1);color:#fff;font-size:38px;transform:rotate(-8deg);box-shadow:0 12px 35px #1687c155}
+.telegram-copy{font-size:12px;line-height:1.7;color:#c5cdd1;margin:8px 0 18px;max-width:390px}
+.telegram-button{display:flex;align-items:center;gap:12px;padding:13px 15px;border:1px solid #35b8f2;border-radius:10px;color:#fff;text-decoration:none;background:linear-gradient(105deg,#168fc9,#0876aa);box-shadow:0 0 22px #168fc933;transition:.2s}
+.telegram-button:hover{transform:translateY(-2px);box-shadow:0 0 28px #168fc966}
+.telegram-button-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#ffffff24;font-size:19px}
+.telegram-button span:nth-child(2){display:flex;flex-direction:column;gap:3px}.telegram-button b{font-size:11px;letter-spacing:.4px}.telegram-button small{font-size:9px;color:#d8f3ff}.telegram-button i{margin-left:auto;font-style:normal}
+@media(max-width:1100px){.lower-grid.schedule-community-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.lower-grid.schedule-community-grid{grid-template-columns:1fr}.telegram-art{min-height:75px}.telegram-art span{width:62px;height:62px}}

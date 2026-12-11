@@ -21,7 +21,8 @@
       "#donateButton": data.donateUrl || cfg.donateUrl,
       ".tiktok-link": data.tiktokUrl || cfg.tiktokUrl,
       ".youtube-link": data.youtubeUrl || cfg.youtubeUrl,
-      ".twitch-link": data.twitchUrl || cfg.twitchUrl
+      ".twitch-link": data.twitchUrl || cfg.twitchUrl,
+      "#telegramLink": data.telegramUrl || cfg.telegramUrl
     };
     Object.entries(links).forEach(([selector, url]) => {
       if (url) document.querySelectorAll(selector).forEach(el => el.href = safeUrl(url));
